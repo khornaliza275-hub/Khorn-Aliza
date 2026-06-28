@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khorn Aliza - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .cv-container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 850px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            display: flex;
+        }
+
+        /* Left Column Style */
+        .left-column {
+            background-color: #1e293b;
+            color: #ffffff;
+            width: 35%;
+            padding: 30px 20px;
+        }
+
+        .profile-img-container {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #38bdf8;
+        }
+
+        .section-title-left {
+            color: #38bdf8;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+
+        .contact-info, .language-info, .interests-info {
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        .skills-list {
+            list-style: none;
+        }
+
+        .skills-list li {
+            font-size: 13px;
+            margin-bottom: 6px;
+            position: relative;
+            padding-left: 15px;
+        }
+
+        .skills-list li::before {
+            content: "•";
+            color: #38bdf8;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Right Column Style */
+        .right-column {
+            width: 65%;
+            padding: 40px 30px;
+            color: #334155;
+        }
+
+        .header-name {
+            font-size: 28px;
+            font-weight: bold;
+            color: #0f172a;
+            text-transform: uppercase;
+        }
+
+        .header-title {
+            font-size: 15px;
+            color: #0284c7;
+            letter-spacing: 1px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .section-title-right {
+            font-size: 16px;
+            color: #0f172a;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 2px solid #0284c7;
+            padding-bottom: 4px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        .profile-desc {
+            font-size: 14px;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        .item-block {
+            margin-bottom: 15px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            font-size: 14px;
+            color: #0f172a;
+        }
+
+        .item-sub {
+            font-style: italic;
+            font-size: 13px;
+            color: #64748b;
+            margin-bottom: 5px;
+        }
+
+        .item-desc {
+            font-size: 13px;
+            line-height: 1.5;
+            padding-left: 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .cv-container {
+                flex-direction: column;
+            }
+            .left-column, .right-column {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        <!-- Left Column -->
+        <div class="left-column">
+            <div class="profile-img-container">
+                <!-- Change "photo.jpg" to match the exact name of your downloaded image file -->
+           <img src="https://images2.imgbox.com/71/6a/07LskgYI_o.jpg" alt="Khorn Aliza" class="profile-img">
+            </div>
+
+            <div class="section-title-left">Contact</div>
+            <div class="contact-info">📞 0963715863</div>
+            <div class="contact-info">✉ Khornaliza275@gmail.com</div>
+            <div class="contact-info">📍 Phnom Penh, Cambodia</div>
+
+            <div class="section-title-left">Education</div>
+            <div class="contact-info"><strong>National University of Management (NUM)</strong></div>
+            <div class="contact-info" style="color: #cbd5e1;">Bachelor of Digital Economy</div>
+            <div class="contact-info">Year 1 – Semester 2</div>
+            <div class="contact-info" style="font-style: italic;">2025 – Present</div>
+
+            <div class="section-title-left">Languages</div>
+            <div class="language-info">Khmer: ● ● ● ● ● (Native)</div>
+            <div class="language-info">English: ● ● ● ○ ○ (Intermediate B1)</div>
+
+            <div class="section-title-left">Skills</div>
+            <ul class="skills-list">
+                <li>Microsoft Word</li>
+                <li>Microsoft PowerPoint</li>
+                <li>Canva Design</li>
+                <li>Basic HTML & CSS</li>
+                <li>Communication Skills</li>
+                <li>Teamwork</li>
+                <li>Problem Solving</li>
+                <li>Presentation Skills</li>
+                <li>Time Management</li>
+            </ul>
+
+            <div class="section-title-left">Interests</div>
+            <div class="interests-info">• Technology</div>
+            <div class="interests-info">• Digital Business</div>
+            <div class="interests-info">• Fintech</div>
+            <div class="interests-info">• Graphic Design</div>
+            <div class="interests-info">• Learning English</div>
+            <div class="interests-info">• Social Media & Online Content</div>
+
+            <div class="section-title-left">References</div>
+            <div class="contact-info" style="font-style: italic;">Available upon request.</div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="right-column">
+            <div class="header-name">Khorn Aliza</div>
+            <div class="header-title">Digital Economy Student</div>
+
+            <div class="section-title-right">Profile</div>
+            <p class="profile-desc">
+                Motivated first-year Digital Economy student with a strong interest in technology, business, fintech, and digital skills. A fast learner with good communication and teamwork abilities. Currently improving English, computer, and presentation skills while gaining experience through university projects, internships, and online learning. Passionate about learning new skills and growing in a professional environment.
+            </p>
+
+            <div class="section-title-right">Experience</div>
+            <div class="item-block">
+                <div class="item-header">
+                    <span>Spring Center</span>
+                    <span>2025</span>
+                </div>
+                <div class="item-sub">Internship Trainee | Phnom Penh, Cambodia</div>
+                <ul class="item-desc">
+                    <li>Assisted with daily tasks and team activities</li>
+                    <li>Improved communication and teamwork skills</li>
+                    <li>Gained insight into professional working environments and office responsibilities</li>
+                    <li>Participated in collaborative projects and discussions</li>
+                    <li>Developed problem-solving and time management skills</li>
+                </ul>
+            </div>
+
+            <div class="section-title-right">University Projects</div>
+            
+            <div class="item-block">
+                <div class="item-header">
+                    <span>REAN E-Learning Research Project</span>
+                </div>
+                <ul class="item-desc">
+                    <li>Researched challenges faced by students in online learning</li>
+                    <li>Created interview questions and surveys</li>
+ <li>Analyzed the features and functions of the REAN platform</li>
+                </ul>
+            </div>
+
+            <div class="item-block">
+                <div class="item-header">
+                    <span>Cambodia Provinces Website Project</span>
+                </div>
+                <ul class="item-desc">
+                    <li>Created HTML pages representing Cambodian provinces</li>
+                    <li>Designed web structures using HTML and CSS</li>
+                </ul>
+            </div>
+
+            <div class="item-block">
+                <div class="item-header">
+                    <span>Fintech in Cambodia Report</span>
+                </div>
+                <ul class="item-desc">
+                    <li>Researched the development of fintech in Cambodia</li>
+                    <li>Created presentation slides and structured reports</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+
